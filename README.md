@@ -1,12 +1,12 @@
 # Tuxxin MCP servers
 
-Model Context Protocol servers run by [Tuxxin LLC](https://tuxxin.com). Every server uses the Streamable HTTP transport (JSON-RPC 2.0 over POST, protocol `2025-06-18`) and is stateless. This repository holds the registry, client configs and docs. The servers run on each product's own domain.
+Model Context Protocol servers run by [Tuxxin LLC](https://tuxxin.com). Every server uses the Streamable HTTP transport (JSON-RPC 2.0 over POST, protocol `2025-06-18`) and is stateless. webshot.site also serves protocol `2026-07-28`. This repository holds the registry, client configs and docs. The servers run on each product's own domain.
 
 | Service | Domain | Endpoint | Auth | Capabilities |
 | --- | --- | --- | --- | --- |
 | [issued.live](servers/issued-live/README.md) | issued.live | `https://issued.live/mcp` | None for 3 tools; API key for 12 | Certificate transparency search, domain DNS history, reverse IP, newly registered domains |
 | [curlhub.sh](servers/curlhub/README.md) | curlhub.sh | `https://curlhub.sh/mcp` | None | Build escaped curl commands from a structured request |
-| [webshot.site](servers/webshot/README.md) | webshot.site | `https://webshot.site/mcp` | None; optional `wsk_` key | Sandboxed screenshots and PDFs of public URLs |
+| [webshot.site](servers/webshot/README.md) | webshot.site | `https://webshot.site/mcp` | None; optional `wsk_` key | Screenshots and PDFs of public URLs with an inline preview, plus a credit check |
 | [webfetch.io](servers/webfetch/README.md) | webfetch.io | `https://webfetch.io/mcp` | `wfk_` key required | Page fetch to markdown, selector extraction to JSON, search engine results |
 | [WorldIP.io](servers/worldip/README.md) | worldip.io | `https://worldip.io/mcp` | None | IPv4 and IPv6 owner, ASN, geolocation, reverse DNS |
 

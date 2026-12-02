@@ -1,7 +1,7 @@
 {
   "$schema": "./schemas/manifest.schema.json",
   "version": "1.0.0",
-  "updated_at": "2026-11-16",
+  "updated_at": "2026-12-02",
   "provider": {
     "name": "Tuxxin LLC",
     "url": "https://tuxxin.com",
@@ -271,13 +271,13 @@
       "id": "webshot",
       "name": "webshot.site",
       "domain": "webshot.site",
-      "description": "Renders a screenshot or PDF of a public URL in an isolated headless Chrome sandbox and returns a link to the file.",
+      "description": "Screenshots or PDFs of public URLs at desktop, tablet or mobile size, with an inline preview image and a link to the full file.",
       "category": "screenshots",
       "status": "live",
       "transport": {
         "type": "streamable-http",
         "url": "https://webshot.site/mcp",
-        "protocol_version": "2025-06-18",
+        "protocol_version": "2026-07-28",
         "stateless": true
       },
       "auth": {
@@ -288,7 +288,7 @@
         "env_var": "WEBSHOT_API_KEY",
         "key_prefix": "wsk_",
         "signup_url": "https://webshot.site/pricing",
-        "notes": "Keyless calls use the free credit bucket. A paid key bills the key's plan. An invalid key returns 401."
+        "notes": "Keyless calls use the free credit bucket. A paid key bills the key's plan. An invalid key makes each tool call return a tool error naming the problem."
       },
       "rate_limits": {
         "keyless": "5 credits per 15 minutes per client IP; a viewport capture costs 1 credit, full_page costs 2",
@@ -301,20 +301,29 @@
       "tools": [
         {
           "name": "capture_sandbox_webshot",
-          "description": "Screenshot or PDF of a public URL at desktop, tablet or mobile size; private and metadata addresses are refused.",
+          "description": "Screenshot or PDF of a public URL at desktop, tablet or mobile size, returned as a preview image, a link and metadata; private and metadata addresses are refused.",
           "access": "free",
           "parameters": [
             "format",
             "full_page",
+            "include_preview",
+            "theme",
             "url",
             "viewport"
           ],
           "required": [
             "url"
           ]
+        },
+        {
+          "name": "get_webshot_usage",
+          "description": "Credits left, when the next credit arrives, and the plan limits for the caller. Costs nothing.",
+          "access": "free",
+          "parameters": [],
+          "required": []
         }
       ],
-      "server_card": "https://webshot.site/.well-known/mcp/server-card.json"
+      "server_card": "https://webshot.site/mcp/server-card"
     },
     {
       "id": "webfetch",
