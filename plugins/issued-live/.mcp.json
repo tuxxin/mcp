@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "issued-live": {
+      "type": "http",
+      "url": "https://issued.live/mcp",
+      "note": "Hosted issued.live MCP server. lookup_domain, recent_certificates and corpus_stats are free without a key (1,000 requests per day per IP). The other 12 tools need an issued.live API key sent as Authorization: Bearer <key>; called without one, they return a message naming the plan. Plans: https://issued.live/pricing"
+    }
+  }
+}

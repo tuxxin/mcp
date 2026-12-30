@@ -1,0 +1,17 @@
+{
+  "name": "worldip",
+  "version": "1.0.0",
+  "description": "Look up the owner, ASN, location, CIDR and reverse DNS of any public IPv4 or IPv6 address with WorldIP.io, plus a daily count of the domains hosted on an IPv4 address. No key or sign-up.",
+  "author": {
+    "name": "Tuxxin LLC",
+    "url": "https://tuxxin.com"
+  },
+  "repository": "https://github.com/tuxxin/mcp",
+  "homepage": "https://worldip.io",
+  "license": "MIT",
+  "keywords": [
+    "worldip",
+    "worldip.io",
+    "worldip ip lookup"
+  ]
+}

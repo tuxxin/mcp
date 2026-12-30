@@ -1,0 +1,17 @@
+{
+  "name": "curlhub",
+  "version": "1.0.0",
+  "description": "Build correctly escaped curl commands from a structured HTTP request with curlhub.sh. Returns a shell string and an argv array that runs without a shell. No key or sign-up.",
+  "author": {
+    "name": "Tuxxin LLC",
+    "url": "https://tuxxin.com"
+  },
+  "repository": "https://github.com/tuxxin/mcp",
+  "homepage": "https://curlhub.sh",
+  "license": "MIT",
+  "keywords": [
+    "curlhub",
+    "curlhub.sh",
+    "curlhub curl builder"
+  ]
+}

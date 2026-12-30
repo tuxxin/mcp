@@ -99,6 +99,10 @@ curl -s https://worldip.io/mcp \
 
 `/mcp` accepts POST only and returns 405 to a GET.
 
+## Grok Build plugins
+
+[`plugins/`](plugins/) holds one [Grok Build](https://github.com/xai-org/plugin-marketplace) plugin for each server that works without a key: [issued.live](plugins/issued-live/README.md), [webshot.site](plugins/webshot/README.md), [WorldIP.io](plugins/worldip/README.md) and [curlhub.sh](plugins/curlhub/README.md). Each folder has a `.grok-plugin/plugin.json` manifest, a `.mcp.json` server config and a README. The plugin configs name each server after its product: `issued-live`, `webshot`, `worldip` and `curlhub`. webfetch.io requires a key from a signed-up account and has no plugin.
+
 ## Authentication
 
 | Server | Header | Environment variable | Get a key |
@@ -117,3 +121,7 @@ curlhub.sh and WorldIP.io take no key. Keep keys in environment variables or a s
 4. Run `pip install "jsonschema[format]"` and then `python3 scripts/validate.py`.
 
 The [validate](.github/workflows/validate.yml) workflow runs the same check on every push and pull request. It checks the schema, confirms each config matches its manifest entry and the combined file, rejects literal API keys in headers, and rejects non-ASCII characters.
+
+## License
+
+MIT. See [LICENSE](LICENSE).

@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "worldip": {
+      "type": "http",
+      "url": "https://worldip.io/mcp",
+      "note": "Hosted WorldIP.io MCP server. No key or sign-up; 1,000 requests per day and 60 per minute per IP. Tools: lookup_ip, whats_my_ip."
+    }
+  }
+}

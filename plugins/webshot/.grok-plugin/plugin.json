@@ -1,0 +1,17 @@
+{
+  "name": "webshot",
+  "version": "1.0.0",
+  "description": "Screenshot public web pages with webshot.site. Each capture runs in an isolated headless Chrome at desktop, tablet or mobile size and returns an inline preview, a link to the full JPG, PNG, WebP or PDF, and metadata. Free captures need no key.",
+  "author": {
+    "name": "Tuxxin LLC",
+    "url": "https://tuxxin.com"
+  },
+  "repository": "https://github.com/tuxxin/mcp",
+  "homepage": "https://webshot.site",
+  "license": "MIT",
+  "keywords": [
+    "webshot",
+    "webshot.site",
+    "webshot screenshot"
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "curlhub": {
+      "type": "http",
+      "url": "https://curlhub.sh/mcp",
+      "note": "Hosted curlhub.sh MCP server. No key or sign-up; 60 requests per minute per IP. Tool: validate_and_format_curl."
+    }
+  }
+}

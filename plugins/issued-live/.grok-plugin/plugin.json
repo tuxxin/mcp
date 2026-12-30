@@ -1,0 +1,17 @@
+{
+  "name": "issued-live",
+  "version": "1.0.0",
+  "description": "Search certificate transparency logs and DNS history with issued.live: the certificates issued for a domain, the addresses it has resolved to, and what was logged in the last 30 minutes. Three tools work without a key; the other twelve need an issued.live API key.",
+  "author": {
+    "name": "Tuxxin LLC",
+    "url": "https://tuxxin.com"
+  },
+  "repository": "https://github.com/tuxxin/mcp",
+  "homepage": "https://issued.live",
+  "license": "MIT",
+  "keywords": [
+    "issued.live",
+    "issued live",
+    "issued.live certificate transparency"
+  ]
+}

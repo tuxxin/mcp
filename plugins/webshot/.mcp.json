@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "webshot": {
+      "type": "http",
+      "url": "https://webshot.site/mcp",
+      "note": "Hosted webshot.site MCP server. Without a key, captures use a free allowance of 5 credits per 15 minutes per IP (1 credit for the first screen, 2 for a full page). A paid key from https://webshot.site/pricing goes in Authorization: Bearer wsk_<key>. Tools: capture_sandbox_webshot, get_webshot_usage."
+    }
+  }
+}
